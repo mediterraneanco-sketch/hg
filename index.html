@@ -246,10 +246,27 @@
         }
 
         .projects-bar h2,
-        .contact-box h2 {
+        .contact-box h2,
+        .map-box h2 {
             margin: 0 0 16px;
             color: var(--forest-dark);
             font-size: 1.35rem;
+        }
+
+        .map-frame {
+            width: 100%;
+            height: 360px;
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            overflow: hidden;
+            margin-bottom: 14px;
+        }
+
+        .map-frame iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            display: block;
         }
 
         .project-buttons {
@@ -419,7 +436,7 @@
                 <a href="ar.html">Arabic</a>
                 <a href="https://mediterraneanco-sketch.github.io/fawns-tale/" target="_blank" rel="noopener">Fawns Tale</a>
                 <a href="https://mediterraneanco-sketch.github.io/Khmelitsipeli/" target="_blank" rel="noopener">Khmelitsipeli</a>
-                <a href="https://maps.app.goo.gl/kUTX6uGqfoDKKbEs8" target="_blank" rel="noopener">Google Maps</a>
+                <a href="#map-section">Google Maps</a>
                 <a href="#contact">Contact</a>
             </nav>
         </div>
@@ -433,7 +450,7 @@
                 <div class="actions">
                     <a href="#text-feed" class="btn btn-primary">Read Text</a>
                     <a href="https://chargali-legacy.blogspot.com/?m=1" target="_blank" rel="noopener" class="btn btn-amber">Main Page</a>
-                    <a href="https://maps.app.goo.gl/kUTX6uGqfoDKKbEs8" target="_blank" rel="noopener" class="btn btn-ghost">Google Maps</a>
+                    <a href="#map-section" class="btn btn-ghost">Google Maps</a>
                     <a href="#contact" class="btn btn-ghost">Contact</a>
                 </div>
             </div>
@@ -454,7 +471,23 @@
                 <a href="https://chargali-legacy.blogspot.com/?m=1" target="_blank" rel="noopener" class="btn btn-amber">Main Page</a>
                 <a href="https://mediterraneanco-sketch.github.io/fawns-tale/" target="_blank" rel="noopener" class="btn btn-primary">Fawns Tale</a>
                 <a href="https://mediterraneanco-sketch.github.io/Khmelitsipeli/" target="_blank" rel="noopener" class="btn btn-primary">Khmelitsipeli</a>
-                <a href="https://maps.app.goo.gl/kUTX6uGqfoDKKbEs8" target="_blank" rel="noopener" class="btn btn-ghost">Google Maps</a>
+                <a href="https://maps.app.goo.gl/kUTX6uGqfoDKKbEs8" target="_blank" rel="noopener" class="btn btn-ghost">Open in Google Maps</a>
+            </div>
+        </section>
+
+        <section class="panel map-box" id="map-section">
+            <h2>Google Maps</h2>
+            <div class="map-frame">
+                <iframe
+                    src="https://www.google.com/maps?q=42.3295032,44.9232883&z=15&output=embed"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    allowfullscreen
+                    title="Google Maps Location">
+                </iframe>
+            </div>
+            <div class="actions">
+                <a href="https://maps.app.goo.gl/kUTX6uGqfoDKKbEs8" target="_blank" rel="noopener" class="btn btn-primary">Open Google Maps Link</a>
             </div>
         </section>
 
